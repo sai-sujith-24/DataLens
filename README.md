@@ -1,8 +1,22 @@
 # DataLens – Intelligent Data Analysis Dashboard
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Launch%20DataLens-6C63FF?style=for-the-badge&logo=streamlit&logoColor=white)](https://datalens-sujith.streamlit.app)
+[![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
+
+
 DataLens is a local-first web dashboard that helps people inspect, clean, explore, visualize, and report on CSV and Excel datasets without writing analysis code. It combines transparent statistical checks with reversible cleaning actions and interactive Plotly charts.
 
 > **Portfolio project:** DataLens is an educational and analytical aid. Automated quality flags are heuristics; review them against the meaning and rules of your data.
+
+## 🚀 Live demo
+
+**[Launch DataLens](https://datalens-sujith.streamlit.app)** · **[Source code](https://github.com/sai-sujith-24/DataLens)**
+
+Try the dashboard directly in your browser without installing Python. Select one of the three synthetic sample datasets to explore the features immediately.
+
+**Privacy note:** The public demo processes uploaded files on the hosted server. Use synthetic or non-sensitive data only. Run DataLens locally for private datasets.
 
 ## Problem statement
 
@@ -83,7 +97,12 @@ DataLens/
 ### Windows laptop using VS Code
 
 1. Install Python 3.11 and VS Code. During Python setup, enable **Add Python to PATH**.
-2. Download and extract the ZIP, then in VS Code choose **File → Open Folder** and open the extracted `datalens` folder.
+2. Clone the repository (or download and extract its ZIP), then open the project root containing `app.py` and `requirements.txt` in VS Code.
+
+   ```powershell
+   git clone https://github.com/sai-sujith-24/DataLens.git
+   cd DataLens
+   ```
 3. Open **Terminal → New Terminal**. In PowerShell, create and activate a virtual environment:
 
    ```powershell
@@ -111,6 +130,8 @@ DataLens/
 ### macOS / Linux
 
 ```bash
+git clone https://github.com/sai-sujith-24/DataLens.git
+cd DataLens
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
@@ -153,42 +174,30 @@ python -m pytest -q
 
 Tests cover file parsing and exports, quality checks, cleaning, filtering and chart creation, synthetic data, rule-based insight generation, and PDF creation.
 
+## Verification status
+
+- The application was launched locally on Windows with Python 3.11 and deployed to Streamlit Community Cloud. Public access was checked in an incognito browser.
+- A synthetic validation CSV containing 12 rows, 7 columns, 2 missing cells, 1 duplicate row and 1 extreme unit-price value was used to validate the updated analysis and PDF report. The report matched these expected counts.
+- The updated project build reported 42 passing automated tests on Python 3.12.16. A complete Python 3.11 regression run and full cloud feature testing have not yet been confirmed.
+- See [testing documentation](docs/TESTING.md) and [changelog](CHANGELOG.md) for the implementation and verification details.
+
 ## Deployment
+
+The public deployment is available at [datalens-sujith.streamlit.app](https://datalens-sujith.streamlit.app). The following steps are for deploying your own copy.
 
 ### Streamlit Community Cloud (free tier)
 
 1. Push the project to a GitHub repository. Community Cloud deploys from a repository you can administer.
 2. Open [share.streamlit.io](https://share.streamlit.io) and sign in with GitHub.
-3. From your workspace, choose **Create app**, then select the repository, branch, and `app.py` as the main file path.
+3. From your workspace, choose **Create app**, then select the repository, `main` branch, and `app.py` as the main file path. Select Python 3.11 in advanced settings if available.
 4. Deploy. The app installs dependencies from the root `requirements.txt`; no secrets are needed.
 5. After deployment, test the sample data and upload with non-sensitive data. Manage or delete the app through the Community Cloud workspace.
 
 Streamlit describes Community Cloud as a free app deployment platform. Resource limits, availability, and deployment policies can change; use its current dashboard and documentation if the interface differs.
 
-### GitHub upload from VS Code terminal
-
-Create an empty repository on GitHub first, then from the project folder:
-
-```powershell
-git init
-git add .
-git commit -m "Build DataLens analysis dashboard"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/datalens.git
-git push -u origin main
-```
-
-Replace `YOUR-USERNAME` with your GitHub username. If Git prompts for authentication, complete the browser sign-in flow. Never commit `.streamlit/secrets.toml` or private datasets.
-
 ## Screenshots
 
-Capture your own app screenshots after running DataLens, then replace these placeholders with the screenshots you want visitors to see:
-
-- `docs/screenshots/dashboard.png` — Home page and KPI cards
-- `docs/screenshots/data-quality.png` — quality findings and suggestions
-- `docs/screenshots/visualizations.png` — an interactive chart
-
-In VS Code, save PNG screenshots under `docs/screenshots/` using those filenames. The screenshot folder includes a `.gitkeep` file so the empty location is present in Git. Add Markdown image links here, for example: `![DataLens dashboard](docs/screenshots/dashboard.png)`. Screenshots are intentionally not fabricated or included in this starter release.
+Explore the live demo to see the dashboard, data-quality review, interactive charts, and reporting workflow. Repository screenshots have not yet been added.
 
 ## Limitations
 
@@ -199,7 +208,7 @@ In VS Code, save PNG screenshots under `docs/screenshots/` using those filenames
 - Streamlit reruns the app after UI actions; very large datasets can make interactions slower.
 - PDF chart rendering requires Matplotlib. Reports include a maximum of 30 profile columns and 12 numeric summaries for readability.
 - This release does not perform predictive modeling or provide domain-specific validation rules.
-- If deployed publicly, the server processes uploaded files during the session. Do not use sensitive data on an instance you do not control.
+- In the public deployment, the server processes uploaded files during the session. Do not use sensitive data on an instance you do not control.
 
 ## Future enhancements
 
