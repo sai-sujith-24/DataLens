@@ -197,7 +197,25 @@ Streamlit describes Community Cloud as a free app deployment platform. Resource 
 
 ## Screenshots
 
-Explore the live demo to see the dashboard, data-quality review, interactive charts, and reporting workflow. Repository screenshots have not yet been added.
+## 📸 Application Screenshots
+
+### Home Dashboard
+![Home Dashboard](docs/screenshots/dashboard.png)
+
+### Data Quality Analysis
+![Data Quality](docs/screenshots/dataquality.png)
+
+### Smart Data Cleaning
+![Data Cleaning](docs/screenshots/datacleaning.png)
+
+### Interactive Visualizations
+![Visualizations](docs/screenshots/visualizations.png)
+
+### Intelligent Insights
+![Intelligent Insights](docs/screenshots/intelligentinsights.png)
+
+### Dark Mode
+![Dark Mode](docs/screenshots/darkmode.png)
 
 ## Limitations
 
