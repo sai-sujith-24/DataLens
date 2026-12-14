@@ -1,0 +1,162 @@
+student_id,program,year,study_hours_per_day,attendance_pct,assignment_score,exam_score,learning_mode
+STU-1001,Computer Science,2,2.3,91.3,50.3,37.8,Classroom
+STU-1002,AI & Data Science,4,4.0,81.0,52.3,36.5,Online
+STU-1003,AI & Data Science,3,3.3,81.9,77.1,42.6,Classroom
+STU-1004,Electronics,3,2.0,87.3,53.3,21.0,Classroom
+STU-1005,Electronics,2,3.6,95.4,71.5,54.9,Classroom
+STU-1006,Electronics,1,1.0,80.3,29.9,24.7,Classroom
+STU-1007,AI & Data Science,2,3.5,86.9,75.7,64.3,Hybrid
+STU-1008,Computer Science,1,2.1,78.9,53.4,27.5,Classroom
+STU-1009,Computer Science,2,3.6,68.7,74.5,60.6,Online
+STU-1010,Computer Science,1,3.3,82.0,71.6,41.8,Hybrid
+STU-1011,Computer Science,3,1.8,87.9,51.9,33.7,Online
+STU-1012,Computer Science,1,3.5,85.9,62.9,71.1,Classroom
+STU-1013,Electronics,2,3.2,81.0,59.3,61.8,Classroom
+STU-1014,AI & Data Science,3,2.0,,80.4,47.6,Hybrid
+STU-1015,AI & Data Science,3,5.3,68.5,78.1,85.6,Hybrid
+STU-1016,AI & Data Science,3,3.8,80.6,76.4,44.6,Classroom
+STU-1017,AI & Data Science,1,1.3,99.4,58.8,34.8,Classroom
+STU-1018,AI & Data Science,3,1.6,79.5,30.4,0.3,Classroom
+STU-1019,Computer Science,1,3.2,81.6,46.6,32.0,Hybrid
+STU-1020,AI & Data Science,2,3.2,97.2,77.2,61.5,Online
+STU-1021,AI & Data Science,2,1.9,83.3,53.9,52.5,Classroom
+STU-1022,AI & Data Science,3,4.3,84.8,60.3,67.4,Classroom
+STU-1023,Electronics,1,2.9,69.3,61.3,47.3,Hybrid
+STU-1024,AI & Data Science,3,1.7,91.0,54.2,53.8,Hybrid
+STU-1025,AI & Data Science,1,2.3,97.1,79.3,34.8,Hybrid
+STU-1026,AI & Data Science,2,2.6,81.3,49.7,47.2,Classroom
+STU-1027,Computer Science,3,0.9,93.5,41.4,23.5,Classroom
+STU-1028,AI & Data Science,4,1.8,92.7,55.8,40.0,Hybrid
+STU-1029,AI & Data Science,1,0.5,51.9,49.2,23.0,Classroom
+STU-1030,AI & Data Science,2,2.4,96.8,58.5,38.2,Classroom
+STU-1031,AI & Data Science,3,3.6,66.6,66.2,53.4,Hybrid
+STU-1032,Electronics,3,1.2,86.7,47.4,25.0,Online
+STU-1033,Computer Science,4,3.2,87.0,59.6,46.8,Classroom
+STU-1034,AI & Data Science,3,1.3,79.4,45.9,32.6,Classroom
+STU-1035,AI & Data Science,2,2.6,78.0,51.3,40.7,Hybrid
+STU-1036,Computer Science,2,2.2,77.8,61.5,59.0,Classroom
+STU-1037,Computer Science,3,1.3,76.8,42.7,49.8,Classroom
+STU-1038,AI & Data Science,2,2.1,77.0,62.8,23.7,Classroom
+STU-1039,Electronics,1,1.3,74.0,30.6,142.0,Classroom
+STU-1040,AI & Data Science,4,3.2,80.9,37.4,23.2,Hybrid
+STU-1041,AI & Data Science,3,2.9,83.1,84.6,56.9,Classroom
+STU-1042,Computer Science,1,4.3,79.7,53.6,58.6,Classroom
+STU-1043,Computer Science,3,1.0,85.3,55.6,13.3,Hybrid
+STU-1044,AI & Data Science,2,4.2,72.9,65.3,57.6,Hybrid
+STU-1045,Computer Science,4,2.7,84.0,66.3,43.7,Classroom
+STU-1046,Computer Science,2,3.3,90.8,85.3,56.5,Hybrid
+STU-1047,AI & Data Science,1,2.6,99.2,60.9,45.2,Hybrid
+STU-1048,Computer Science,4,4.7,68.0,74.3,47.0,Hybrid
+STU-1049,AI & Data Science,2,4.5,90.2,65.5,38.9,Classroom
+STU-1050,Computer Science,4,4.1,84.9,71.8,49.5,Classroom
+STU-1051,Computer Science,2,3.1,60.4,41.9,22.0,Classroom
+STU-1052,Computer Science,2,0.0,75.1,53.4,40.0,Classroom
+STU-1053,AI & Data Science,1,3.5,71.0,60.1,34.7,Classroom
+STU-1054,AI & Data Science,4,2.8,87.6,48.2,45.3,Classroom
+STU-1055,AI & Data Science,3,2.6,98.2,57.7,27.3,Classroom
+STU-1056,AI & Data Science,1,3.3,95.8,61.8,53.6,Online
+STU-1057,Electronics,1,4.3,84.6,79.8,81.2,Classroom
+STU-1058,Electronics,2,3.1,97.1,46.8,57.0,Hybrid
+STU-1059,AI & Data Science,2,2.2,86.2,45.8,33.8,Classroom
+STU-1060,Computer Science,4,1.8,84.4,58.7,63.7,Classroom
+STU-1061,AI & Data Science,4,3.3,65.3,51.8,1.9,Classroom
+STU-1062,AI & Data Science,3,4.2,,63.8,44.5,Classroom
+STU-1063,AI & Data Science,1,3.5,77.9,65.8,26.8,Hybrid
+STU-1064,AI & Data Science,2,3.4,73.5,50.0,20.6,Online
+STU-1065,AI & Data Science,4,2.2,71.1,55.3,18.9,Classroom
+STU-1066,Computer Science,2,1.3,76.8,30.8,5.8,Hybrid
+STU-1067,AI & Data Science,4,4.0,92.9,52.0,32.2,Classroom
+STU-1068,Electronics,3,3.6,87.0,63.9,45.8,Classroom
+STU-1069,Computer Science,1,0.5,84.9,35.3,36.4,Classroom
+STU-1070,AI & Data Science,1,1.9,78.0,42.0,36.9,Classroom
+STU-1071,Electronics,3,4.1,77.0,54.1,39.2,Classroom
+STU-1072,Computer Science,3,4.1,81.7,65.5,41.5,Classroom
+STU-1073,AI & Data Science,1,2.0,73.8,48.0,28.0,Classroom
+STU-1074,Computer Science,3,5.6,83.8,74.4,91.4,Classroom
+STU-1075,Computer Science,2,4.6,80.4,73.2,36.7,Hybrid
+STU-1076,Computer Science,2,4.0,78.6,82.3,77.6,Hybrid
+STU-1077,Computer Science,4,2.6,83.7,53.1,43.6,Hybrid
+STU-1078,Electronics,3,1.1,81.6,58.9,37.2,Classroom
+STU-1079,AI & Data Science,1,3.8,84.9,60.7,85.0,Hybrid
+STU-1080,Electronics,4,5.0,71.6,58.4,54.0,Classroom
+STU-1081,AI & Data Science,4,3.9,70.9,65.6,40.9,Classroom
+STU-1082,Electronics,4,1.5,72.7,44.1,33.5,Hybrid
+STU-1083,Computer Science,4,4.2,71.1,80.3,71.0,Classroom
+STU-1084,AI & Data Science,4,2.0,95.4,45.1,44.0,Classroom
+STU-1085,Computer Science,1,0.1,72.3,42.4,28.2,Classroom
+STU-1086,Electronics,3,3.2,85.5,68.0,45.4,Hybrid
+STU-1087,Electronics,3,0.0,89.2,47.1,15.5,Classroom
+STU-1088,Computer Science,1,2.9,97.1,79.8,60.0,Classroom
+STU-1089,AI & Data Science,3,4.1,79.3,54.2,53.4,Classroom
+STU-1090,AI & Data Science,2,4.1,75.5,64.8,42.9,Hybrid
+STU-1091,AI & Data Science,3,6.2,83.5,79.8,51.1,Online
+STU-1092,AI & Data Science,1,3.6,100.0,80.2,43.2,Hybrid
+STU-1093,Computer Science,2,1.6,78.6,35.0,7.0,Classroom
+STU-1094,AI & Data Science,3,3.6,91.5,47.8,36.0,Classroom
+STU-1095,Computer Science,2,3 hours,92.0,60.9,31.5,Hybrid
+STU-1096,Computer Science,1,2.1,69.0,54.3,48.3,Classroom
+STU-1097,AI & Data Science,2,0.6,93.9,41.0,5.7,Classroom
+STU-1098,Computer Science,2,2.3,89.6,49.8,26.1,Classroom
+STU-1099,Electronics,1,1.9,64.7,46.1,41.8,Classroom
+STU-1100,AI & Data Science,4,2.3,92.1,60.3,47.3,Classroom
+STU-1101,Electronics,3,2.6,95.3,67.5,50.0,Hybrid
+STU-1102,Computer Science,4,3.7,82.6,58.5,40.6,Classroom
+STU-1103,AI & Data Science,2,3.5,84.8,51.4,38.1,Classroom
+STU-1104,AI & Data Science,2,4.6,89.5,74.5,61.8,Online
+STU-1105,Computer Science,1,2.1,85.4,46.5,44.4,Classroom
+STU-1106,Computer Science,4,3.9,72.4,80.7,58.4,Hybrid
+STU-1107,Electronics,2,0.6,69.0,40.7,27.0,Classroom
+STU-1108,Electronics,2,2.8,73.7,61.6,27.5,Hybrid
+STU-1109,AI & Data Science,3,0.8,73.9,34.5,30.2,Classroom
+STU-1110,Electronics,1,1.7,88.5,56.2,61.7,Classroom
+STU-1111,Electronics,4,4.1,68.0,57.6,37.8,Online
+STU-1112,,1,1.6,72.6,42.8,33.2,Classroom
+STU-1113,AI & Data Science,3,4.6,72.3,68.5,44.6,Online
+STU-1114,Computer Science,3,4.9,95.3,71.8,65.0,Classroom
+STU-1115,Electronics,3,3.5,100.0,72.0,60.0,Online
+STU-1116,AI & Data Science,3,2.4,86.6,55.4,19.8,Classroom
+STU-1117,AI & Data Science,1,1.6,90.5,59.0,36.3,Hybrid
+STU-1118,AI & Data Science,4,1.8,88.9,53.1,34.6,Classroom
+STU-1119,AI & Data Science,2,2.7,71.6,49.6,29.2,Classroom
+STU-1120,AI & Data Science,4,1.6,74.6,58.8,43.4,Hybrid
+STU-1121,AI & Data Science,3,2.7,86.9,55.7,34.8,Classroom
+STU-1122,AI & Data Science,3,1.8,83.1,47.7,18.2,Hybrid
+STU-1123,Electronics,1,3.6,58.9,51.6,62.4,Classroom
+STU-1124,Computer Science,3,0.5,71.3,47.3,31.3,Online
+STU-1125,Electronics,2,3.4,81.1,48.5,58.4,Hybrid
+STU-1126,Computer Science,2,4.0,65.9,44.4,42.7,Hybrid
+STU-1127,Electronics,2,1.5,88.1,46.4,35.0,Online
+STU-1128,Computer Science,4,4.6,88.5,63.0,64.2,Classroom
+STU-1129,Computer Science,2,4.7,95.5,65.9,62.7,Classroom
+STU-1130,Electronics,1,3.7,69.3,63.4,42.6,Hybrid
+STU-1131,Computer Science,3,0.9,79.0,63.4,40.4,Hybrid
+STU-1132,AI & Data Science,4,3.1,90.5,63.0,41.7,Classroom
+STU-1133,Computer Science,3,0.8,71.9,38.8,34.7,Classroom
+STU-1134,Electronics,4,2.2,81.9,41.0,18.6,Classroom
+STU-1135,Electronics,4,1.2,74.0,38.3,24.5,Online
+STU-1136,Computer Science,4,3.0,81.1,45.8,40.8,Online
+STU-1137,AI & Data Science,4,1.9,67.8,33.2,23.9,Classroom
+STU-1138,Computer Science,4,3.2,81.6,54.9,45.4,Online
+STU-1139,Electronics,3,4.0,98.2,74.3,41.1,Hybrid
+STU-1140,Electronics,1,1.9,94.0,53.8,14.3,Classroom
+STU-1141,AI & Data Science,2,3.5,74.6,59.7,63.1,Classroom
+STU-1142,AI & Data Science,2,2.3,79.9,49.3,29.7,Hybrid
+STU-1143,AI & Data Science,4,2.5,69.7,52.6,33.9,Online
+STU-1144,Computer Science,4,2.4,92.3,53.3,42.5,Online
+STU-1145,Computer Science,3,1.9,84.1,38.7,36.5,Classroom
+STU-1146,AI & Data Science,2,2.1,93.1,59.5,52.5,Classroom
+STU-1147,Computer Science,1,3.9,81.4,59.7,57.5,Classroom
+STU-1148,Computer Science,2,4.1,74.2,60.8,41.1,Classroom
+STU-1149,AI & Data Science,4,2.8,89.5,43.1,33.4,Hybrid
+STU-1150,AI & Data Science,1,3.8,67.8,73.5,47.9,Hybrid
+STU-1151,Computer Science,1,4.0,79.1,76.4,33.6,Hybrid
+STU-1152,Electronics,3,3.6,93.6,53.6,41.1,Classroom
+STU-1153,Computer Science,1,0.2,74.3,27.2,13.3,Classroom
+STU-1154,AI & Data Science,4,2.7,51.0,40.1,14.1,Classroom
+STU-1155,AI & Data Science,1,4.4,69.8,70.1,30.7,Classroom
+STU-1156,Electronics,2,3.2,100.0,74.4,51.8,Classroom
+STU-1157,Computer Science,1,2.7,77.2,49.0,29.7,Online
+STU-1158,Electronics,4,2.4,67.8,37.4,23.7,Classroom
+STU-1159,Computer Science,1,3.1,75.6,46.4,52.8,Classroom
+STU-1160,Computer Science,1,2.3,96.2,60.3,41.1,Classroom
+STU-1011,Computer Science,3,1.8,87.9,51.9,33.7,Online
